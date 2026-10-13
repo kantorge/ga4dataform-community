@@ -1,12 +1,12 @@
 defaultAssertionDataset: superform_assertion
 defaultLocation: EU
-defaultProject: dataform-package
+defaultProject: yaffa-2022
 vars:
-  GA4_DATASET: analytics_31337
+  GA4_DATASET: analytics_337449752
   LOCAL_TIMEZONE: Europe/Paris
-  QUALITY_DATASET: superform_quality_31337
-  TRANSFORMATIONS_DATASET: superform_transformations_31337
-  OUTPUTS_DATASET: superform_outputs_31337
+  QUALITY_DATASET: superform_quality_test
+  TRANSFORMATIONS_DATASET: superform_transformations_test
+  OUTPUTS_DATASET: superform_outputs_test
   LABEL_GENERIC_BRAND: superformlabs # constant 
   LABEL_GENERIC_TOOL: ga4dataform # constant for now... 
   LABEL_GENERIC_LICENSE_TYPE: core # core or premium 
